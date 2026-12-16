@@ -1,5 +1,5 @@
 package modelo.Dominio;
-public class Horario extends EntidadBase {
+public class Horario {
 
     private String dia;
     private String franjaHoraria;
@@ -10,7 +10,7 @@ public class Horario extends EntidadBase {
     private String periodoAcademico;
 
     public Horario(String codigo, String dia, String franjaHoraria, String jornada, String codigo_aula, String codigo_asignatura, String codigo_docente, String periodoAcademico) {
-        super(codigo);
+        
         this.dia = dia;
         this.franjaHoraria = franjaHoraria;
         this.jornada = jornada;
@@ -76,8 +76,4 @@ public class Horario extends EntidadBase {
         this.periodoAcademico = periodoAcademico;
     }
 
-    @Override
-    public String obtenerResumen() {
-        return "ID: " + getId() + " | Horario: " + getCodigo() + " | Días: " + dia + " (" + franjaHoraria + ") | Aula: " + codigo_aula;
-    }
 }

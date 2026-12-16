@@ -1,5 +1,5 @@
 package modelo.Dominio;
-public class PeriodoAcademico extends EntidadBase {
+public class PeriodoAcademico{
 
     private String nombre;
     private String fechaInicio;
@@ -10,7 +10,7 @@ public class PeriodoAcademico extends EntidadBase {
     private String anio_lectivo;
 
     public PeriodoAcademico(String codigo, String nombre, String fechaInicio, String fechaFin, int duracion_semanas, String modalidad, String estado, String anio_lectivo) {
-        super(codigo);
+       
         this.nombre = nombre;
         this.fechaInicio = fechaInicio;
         this.fechaFin = fechaFin;
@@ -76,8 +76,5 @@ public class PeriodoAcademico extends EntidadBase {
         this.anio_lectivo = anio_lectivo;
     }
 
-    @Override
-    public String obtenerResumen() {
-        return "ID: " + getId() + " | Periodo: " + getCodigo() + " (" + nombre + ") | Del " + fechaInicio + " al " + fechaFin + " | Estado: " + estado;
-    }
+   
 }

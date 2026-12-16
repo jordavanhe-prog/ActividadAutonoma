@@ -5,12 +5,20 @@ C:\Users\HP\Desktop\SistemaInstitucional\SistemaInstitucional\src\main\java\mode
 C:\Users\HP\Desktop\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Dominio\Calificacion.java
 C:\Users\HP\Desktop\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Dominio\Carrera.java
 C:\Users\HP\Desktop\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Dominio\Docente.java
-C:\Users\HP\Desktop\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Dominio\EntidadBase.java
 C:\Users\HP\Desktop\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Dominio\Estudiante.java
 C:\Users\HP\Desktop\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Dominio\Horario.java
 C:\Users\HP\Desktop\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Dominio\Matricula.java
 C:\Users\HP\Desktop\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Dominio\PeriodoAcademico.java
-C:\Users\HP\Desktop\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Infraestructura\EntidadBaseTXT.java
+C:\Users\HP\Desktop\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Infraestructura\Interface\AsignaturaRepositorio.java
+C:\Users\HP\Desktop\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Infraestructura\Interface\AsistenciaRepositorio.java
+C:\Users\HP\Desktop\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Infraestructura\Interface\AulaRepositorio.java
+C:\Users\HP\Desktop\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Infraestructura\Interface\CalificacionRepositorio.java
+C:\Users\HP\Desktop\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Infraestructura\Interface\CarreraRepositorio.java
+C:\Users\HP\Desktop\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Infraestructura\Interface\DocenteRepositorio.java
+C:\Users\HP\Desktop\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Infraestructura\Interface\EstudianteRepositorio.java
+C:\Users\HP\Desktop\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Infraestructura\Interface\HorarioRepositorio.java
+C:\Users\HP\Desktop\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Infraestructura\Interface\MatriculaRepositorio.java
+C:\Users\HP\Desktop\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Infraestructura\Interface\PeriodoAcademicoRepositorio.java
 C:\Users\HP\Desktop\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Infraestructura\RepositorioAsignaturaTXT.java
 C:\Users\HP\Desktop\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Infraestructura\RepositorioAsistenciaTXT.java
 C:\Users\HP\Desktop\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Infraestructura\RepositorioAulaTXT.java
@@ -23,3 +31,4 @@ C:\Users\HP\Desktop\SistemaInstitucional\SistemaInstitucional\src\main\java\mode
 C:\Users\HP\Desktop\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Infraestructura\RepositorioMatriculaTXT.java
 C:\Users\HP\Desktop\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Infraestructura\RepositorioPeriodoAcademicoTXT.java
 C:\Users\HP\Desktop\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Presentacion\App.java
+C:\Users\HP\Desktop\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Presentacion\InstitutoConsola.java

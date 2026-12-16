@@ -1,5 +1,5 @@
 package modelo.Dominio;
-public class Carrera extends EntidadBase {
+public class Carrera {
 
     // Declaración de los atributos (en el mismo orden que en Entidades.json)
     private String especialidad;
@@ -12,7 +12,7 @@ public class Carrera extends EntidadBase {
     // Constructor
     public Carrera(String codigo, String especialidad, String facultad, String descripcion, String titulo_otorgado, String total_creditos, String modalidad) {
         // Valida y asigna el código y el ID autoincremental en la clase padre (EntidadBase)
-        super(codigo);
+        
 
         this.especialidad = especialidad;
         this.facultad = facultad;
@@ -65,12 +65,4 @@ public class Carrera extends EntidadBase {
         this.modalidad = modalidad;
     }
 
-    // Implementación obligatoria del método abstracto de EntidadBase
-
-    //Anotación que se coloca encima de un método en una clase hija para indicarle al 
-    //compilador que esta sobrescribiendo un método que ya existe en su clase padre.
-    @Override
-    public String obtenerResumen() {
-        return "ID: " + getId() + " | Código: " + getCodigo() + " | Especialidad: " + especialidad + " | Facultad: " + facultad;
-    }
 }

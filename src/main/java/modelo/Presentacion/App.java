@@ -6,7 +6,6 @@ import modelo.Dominio.Aula;
 import modelo.Dominio.Calificacion;
 import modelo.Dominio.Carrera;
 import modelo.Dominio.Docente;
-import modelo.Dominio.EntidadBase;
 import modelo.Dominio.Estudiante;
 import modelo.Dominio.Horario;
 import modelo.Dominio.Matricula;
@@ -67,7 +66,6 @@ public class App {
                     sistema.getCalificacion() + ": " +
                     sistema.getCarrera() + ": " +
                     sistema.getDocente() + ": " +
-                    sistema.getEntidadBase() + ": " +
                     sistema.getEntidades() + ": " +
                     sistema.getEstudiante() + ": " +
                     sistema.getHorario() + ": " +

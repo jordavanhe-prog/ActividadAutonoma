@@ -1,5 +1,5 @@
 package modelo.Dominio;
-public class Calificacion extends EntidadBase {
+public class Calificacion {
 
     private String estudiante;
     private String codigo_asignatura;
@@ -10,7 +10,7 @@ public class Calificacion extends EntidadBase {
     private String estado;
 
     public Calificacion(String codigo, String estudiante, String codigo_asignatura, double nota_parcial1, double nota_parcial2, double nota_examen, double notaFinal, String estado) {
-        super(codigo);
+        
         this.estudiante = estudiante;
         this.codigo_asignatura = codigo_asignatura;
         this.nota_parcial1 = nota_parcial1;
@@ -76,8 +76,4 @@ public class Calificacion extends EntidadBase {
         this.estado = estado;
     }
 
-    @Override
-    public String obtenerResumen() {
-        return "ID: " + getId() + " | Registro: " + getCodigo() + " | Estudiante: " + estudiante + " | Nota Final: " + notaFinal + " (" + estado + ")";
-    }
 }

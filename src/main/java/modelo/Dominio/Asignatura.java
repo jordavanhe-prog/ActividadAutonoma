@@ -1,6 +1,6 @@
 package modelo.Dominio;
 
-public class Asignatura extends EntidadBase {
+public class Asignatura{
 
     // Atributos
     private String nivel;
@@ -17,8 +17,6 @@ public class Asignatura extends EntidadBase {
             double hora_total,
             String tipo_asignatura,
             String area_formacion) {
-
-        super(codigo);
 
         this.nivel = nivel;
         this.credito = credito;
@@ -64,4 +62,17 @@ public class Asignatura extends EntidadBase {
 
     // Setter de tipo_asignatura
     public void setTipo_asignatura(String tipo_asignatura) {
-        this
+        this.tipo_asignatura = tipo_asignatura;
+    }
+
+ // Getter de area_formacion
+    public String getTipo_area_formacion() {
+        return area_formacion;
+    } 
+
+ // Setter de area_formacion
+    public void setTipo_area_formacion(String tipo_asignatura) {
+        this.area_formacion = area_formacion;
+    }
+
+}
