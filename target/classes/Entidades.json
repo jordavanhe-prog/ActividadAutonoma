@@ -1,0 +1,131 @@
+{
+  "SistemaInstituto": {
+    "Carreras": [
+      {
+        "id_carrera(PK)": 1,
+        "codigo": "CAR-001",
+        "especialidad": "Desarrollo de Software",
+        "facultad": "Tecnologías de la Información",
+        "descripcion": "Formación enfocada en el diseño, programación, pruebas y mantenimiento de aplicaciones web, móviles y de escritorio.",
+        "titulo_otorgado": "Tecnólogo/a Superior en Desarrollo de Software",
+        "total_creditos": 120,
+        "modalidad": "Presencial"
+      }
+    ],
+    "Asignaturas": [
+      {
+        "Id_asignatura": 1,
+        "codigo": "ASG-001",
+        "nivel": "Segundo Nivel",
+        "creditos": 3,
+        "horas_totales": 120,
+        "tipo_asignatura": "Obligatoria",
+        "area_formacion": "Profesional"
+      }
+    ],
+    "Estudiantes": [
+      {
+        "id_estudiantes": 1,
+        "codigo": "EST-202601",
+        "cedula": "1723456789",
+        "nombre": "Jordan David",
+        "correo": "jordan.david@instituto.edu.ec",
+        "telefono": "0991234567",
+        "nivel": "Segundo Nivel",
+        "jornada": "Matutina",
+        "codigo_carrera": "CAR-001"
+      }
+    ],
+    "Matriculas": [
+      {
+        "id_matriculas": 1,
+        "codigo": "MAT-0001",
+        "periodoAcademico": "2026-II",
+        "estudiante": "EST-202601",
+        "codigo_carrera": "CAR-001",
+        "nivel": "Segundo Nivel",
+        "fecha_matricula": "2026-10-15",
+        "tipo_matricula": "Ordinaria",
+        "estado": "Activa"
+      }
+    ],
+    "Docentes": [
+      {
+        "id_docentes": 1,
+        "codigo": "DOC-001",
+        "cedula": "1712345678",
+        "nombre": "Carlos Andrade",
+        "correo": "carlos.andrade@instituto.edu.ec",
+        "tituloProfesional": "Ingeniero en Sistemas",
+        "especialidad": "Programación Orientada a Objetos",
+        "tipoContrato": "Tiempo Completo",
+        "facultad": "Tecnologías de la Información"
+      }
+    ],
+    "Aulas": [
+      {
+        "id_aulas": 1,
+        "codigo": "LAB-01",
+        "nombre": "Laboratorio de Desarrollo 1",
+        "bloque": "Bloque B",
+        "piso": 2,
+        "capacidad": 30,
+        "tipo": "Laboratorio de Cómputo",
+        "equipamiento": "30 PCs, Proyector, Aire Acondicionado",
+        "estado": "Disponible"
+      }
+    ],
+    "Horarios": [
+      {
+        "id_horarios": 1,
+        "codigo": "HOR-01",
+        "dia": "Lunes y Miércoles",
+        "franjaHoraria": "18:00 - 20:00",
+        "jornada": "Nocturna",
+        "codigo_aula": "LAB-01",
+        "codigo_asignatura": "ASG-001",
+        "codigo_docente": "DOC-001",
+        "periodoAcademico": "2026-II"
+      }
+    ],
+    "Calificaciones": [
+      {
+        "id_calificaciones": 1,
+        "codigo": "CAL-001",
+        "estudiante": "EST-202601",
+        "codigo_asignatura": "ASG-001",
+        "nota_parcial1": 9.2,
+        "nota_parcial2": 9.8,
+        "nota_examen": 9.5,
+        "notaFinal": 9.5,
+        "estado": "Aprobado"
+      }
+    ],
+    "Asistencias": [
+      {
+        "id_asistencias": 1,
+        "codigo": "ASI-001",
+        "fecha": "2026-12-09",
+        "hora_registro": "18:05",
+        "codigo_estudiante": "EST-202601",
+        "codigo_asignatura": "ASG-001",
+        "codigo_docente": "DOC-001",
+        "estado": "Presente",
+        "observacion": "Asistencia puntual a clase"
+      }
+    ],
+    "PeriodosAcademicos": [
+      {
+        "id_periodo": 1,
+        "codigo": "PER-2026-1",
+        "nombre": "Primer Período Académico 2026",
+        "fechaInicio": "2026-05-04",
+        "fechaFin": "2026-09-18",
+        "duracion_semanas": 18,
+        "modalidad": "Ordinario",
+        "estado": "Finalizado",
+        "anio_lectivo": "2026"
+      }
+    ]
+  }
+}
