@@ -1,4 +1,6 @@
 package modelo.Dominio;
+
+
 public class Carrera {
 
     // Declaración de los atributos (en el mismo orden que en Entidades.json)
@@ -10,9 +12,9 @@ public class Carrera {
     private String modalidad;
 
     // Constructor
-    public Carrera(String codigo, String especialidad, String facultad, String descripcion, String titulo_otorgado, String total_creditos, String modalidad) {
-        // Valida y asigna el código y el ID autoincremental en la clase padre (EntidadBase)
-        
+    public Carrera(String codigo, String especialidad, String facultad,
+            String descripcion, String titulo_otorgado,
+            String total_creditos, String modalidad) {
 
         this.especialidad = especialidad;
         this.facultad = facultad;
@@ -26,6 +28,7 @@ public class Carrera {
     public String getEspecialidad() {
         return especialidad;
     }
+
     public void setEspecialidad(String especialidad) {
         this.especialidad = especialidad;
     }
@@ -33,6 +36,7 @@ public class Carrera {
     public String getFacultad() {
         return facultad;
     }
+
     public void setFacultad(String facultad) {
         this.facultad = facultad;
     }
@@ -40,6 +44,7 @@ public class Carrera {
     public String getDescripcion() {
         return descripcion;
     }
+
     public void setDescripcion(String descripcion) {
         this.descripcion = descripcion;
     }
@@ -47,6 +52,7 @@ public class Carrera {
     public String getTitulo_otorgado() {
         return titulo_otorgado;
     }
+
     public void setTitulo_otorgado(String titulo_otorgado) {
         this.titulo_otorgado = titulo_otorgado;
     }
@@ -54,6 +60,7 @@ public class Carrera {
     public String getTotal_creditos() {
         return total_creditos;
     }
+
     public void setTotal_creditos(String total_creditos) {
         this.total_creditos = total_creditos;
     }
@@ -61,6 +68,7 @@ public class Carrera {
     public String getModalidad() {
         return modalidad;
     }
+
     public void setModalidad(String modalidad) {
         this.modalidad = modalidad;
     }

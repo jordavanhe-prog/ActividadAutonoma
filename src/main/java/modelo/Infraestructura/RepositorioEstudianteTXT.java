@@ -1,12 +1,13 @@
 package modelo.Infraestructura;
 
 import modelo.Dominio.Estudiante;
+import modelo.Infraestructura.Interface.EstudianteRepositorio;
 import java.util.ArrayList;
 import java.util.List;
 import java.nio.file.Path;
 import java.nio.file.Files;
 
-public class RepositorioEstudianteTXT {
+public class RepositorioEstudianteTXT implements EstudianteRepositorio {
 
     private String nombreArchivo;
 
@@ -14,23 +15,26 @@ public class RepositorioEstudianteTXT {
         this.nombreArchivo = nombreArchivo;
     }
 
+    @Override
     public List<Estudiante> getAll() {
         try {
             List<String> datos = Files.readAllLines(Path.of(nombreArchivo));
             List<Estudiante> lista = new ArrayList<>();
 
             for (String fila : datos) {
-                String[] campos = fila.split(";");
+                String[] campos = fila.split(";", -1);
 
-                String cedula = campos[0];
-                String nombre = campos[1];
-                String correo = campos[2];
-                String telefono = campos[3];
-                String nivel = campos[4];
-                String jornada = campos[5];
-                String codigo_carrera = campos[6];
+                String codigo = campos[0];
+                String cedula = campos[1];
+                String nombre = campos[2];
+                String correo = campos[3];
+                String telefono = campos[4];
+                String nivel = campos[5];
+                String jornada = campos[6];
+                String codigo_carrera = campos[7];
 
                 Estudiante estudiante = new Estudiante(
+                    codigo,
                     cedula,
                     nombre,
                     correo,

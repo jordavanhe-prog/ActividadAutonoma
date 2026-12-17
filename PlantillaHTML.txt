@@ -1,0 +1,43 @@
+<DOCTYPE HTML>
+
+<html>
+
+<head>
+</head>
+
+<body>
+	<h2> Sistema Institucional </h2>
+
+	<h3>Asignaturas</h3>
+		</ListaAsignatura>	
+	
+	<h3>Asistencias</h3>
+		</ListaAsistencia>
+
+	<h3>Aulas</h3>
+		</ListaAula>
+
+	<h3>Calificaciones</h3>
+		</ListaCalificacion>
+
+	<h3>Carreras</h3>
+		</ListaCarrera>
+
+	<h3>Docentes</h3>
+		</ListaDocente>
+
+	<h3>Estudiantes</h3>
+		</ListaEstudiante>
+
+	<h3>Horarios</h3>
+		</ListaHorario>
+
+	<h3>Matrículas</h3>
+		</ListaMatricula>
+
+	<h3>Período Académico</h3>
+		</ListaPeriodoAcademico>
+
+</body>
+
+</html>

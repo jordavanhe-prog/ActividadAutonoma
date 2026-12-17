@@ -1,4 +1,6 @@
+
 package modelo.Dominio;
+
 public class Calificacion {
 
     private String estudiante;
@@ -9,8 +11,11 @@ public class Calificacion {
     private double notaFinal;
     private String estado;
 
-    public Calificacion(String codigo, String estudiante, String codigo_asignatura, double nota_parcial1, double nota_parcial2, double nota_examen, double notaFinal, String estado) {
-        
+    public Calificacion(String codigo, String estudiante,
+            String codigo_asignatura, double nota_parcial1,
+            double nota_parcial2, double nota_examen,
+            double notaFinal, String estado) {
+
         this.estudiante = estudiante;
         this.codigo_asignatura = codigo_asignatura;
         this.nota_parcial1 = nota_parcial1;

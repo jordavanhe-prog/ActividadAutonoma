@@ -1,4 +1,4 @@
-package modelo.Infrestructura.Interface;
+package modelo.Infraestructura.Interface;
 
 import java.util.List;
 import modelo.Dominio.PeriodoAcademico;

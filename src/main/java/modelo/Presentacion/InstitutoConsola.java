@@ -31,7 +31,7 @@ public class InstitutoConsola implements InstitutoSalida {
                 asignatura.getNivel() + ": " +
                 asignatura.getCredito() + " " +
                 asignatura.getHora_total() + " " +
-                asignatura.getTipo_Asignatura() + " " +
+                asignatura.getTipo_asignatura() + " " +
                 asignatura.getArea_formacion());
         }
     }
@@ -130,7 +130,7 @@ public class InstitutoConsola implements InstitutoSalida {
             contador++;
             System.out.println(" " + contador + ": " +
                 horario.getDia() + ": " +
-                horario.getFranHoraria() + ": " +
+                horario.getFranjaHoraria() + ": " +
                 horario.getJornada() + ": " +
                 horario.getCodigo_aula() + ": " +
                 horario.getCodigo_asignatura() + ": " +

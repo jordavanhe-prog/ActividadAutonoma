@@ -1,4 +1,6 @@
+
 package modelo.Dominio;
+
 public class Aula {
 
     private String nombre;
@@ -9,8 +11,10 @@ public class Aula {
     private String equipamiento;
     private String estado;
 
-    public Aula(String codigo, String nombre, String bloque, int piso, int capacidad, String tipo, String equipamiento, String estado) {
-       
+    public Aula(String codigo, String nombre, String bloque,
+            int piso, int capacidad, String tipo,
+            String equipamiento, String estado) {
+
         this.nombre = nombre;
         this.bloque = bloque;
         this.piso = piso;
@@ -76,5 +80,4 @@ public class Aula {
         this.estado = estado;
     }
 
-    
 }

@@ -1,4 +1,6 @@
+
 package modelo.Dominio;
+
 public class Asistencia {
 
     private String fecha;
@@ -9,8 +11,12 @@ public class Asistencia {
     private String estado;
     private String observacion;
 
-    public Asistencia(String codigo, String fecha, String hora_registro, String codigo_estudiante, String codigo_asignatura, String codigo_docente, String estado, String observacion) {
-      
+    public Asistencia(String codigo, String fecha, String hora_registro,
+            String codigo_estudiante, String codigo_asignatura,
+            String codigo_docente, String estado, String observacion) {
+
+        // CORREGIDO 
+
         this.fecha = fecha;
         this.hora_registro = hora_registro;
         this.codigo_estudiante = codigo_estudiante;

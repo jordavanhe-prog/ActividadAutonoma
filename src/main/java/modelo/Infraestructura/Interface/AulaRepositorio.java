@@ -1,8 +1,8 @@
-package modelo.Dominio.Infraestructura.Interface;
+package modelo.Infraestructura.Interface;
 
 import java.util.List;
 import modelo.Dominio.Aula;
 
-public interface AulaRepositroio{
-	public List<Aula> getAll();
+public interface AulaRepositorio {
+    public List<Aula> getAll();
 }

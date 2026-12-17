@@ -1,12 +1,13 @@
 package modelo.Infraestructura;
 
 import modelo.Dominio.Carrera;
+import modelo.Infraestructura.Interface.CarreraRepositorio;
 import java.util.ArrayList;
 import java.util.List;
 import java.nio.file.Path;
 import java.nio.file.Files;
 
-public class RepositorioCarreraTXT {
+public class RepositorioCarreraTXT implements CarreraRepositorio {
 
     private String nombreArchivo;
 
@@ -14,22 +15,25 @@ public class RepositorioCarreraTXT {
         this.nombreArchivo = nombreArchivo;
     }
 
+    @Override
     public List<Carrera> getAll() {
         try {
             List<String> datos = Files.readAllLines(Path.of(nombreArchivo));
             List<Carrera> lista = new ArrayList<>();
 
             for (String fila : datos) {
-                String[] campos = fila.split(";");
+                String[] campos = fila.split(";", -1);
 
-                String especialidad = campos[0];
-                String facultad = campos[1];
-                String descripcion = campos[2];
-                String titulo_otorgado = campos[3];
-                int total_creditos = Integer.parseInt(campos[4]);
-                String modalidad = campos[5];
+                String codigo = campos[0];
+                String especialidad = campos[1];
+                String facultad = campos[2];
+                String descripcion = campos[3];
+                String titulo_otorgado = campos[4];
+                String total_creditos = campos[5];
+                String modalidad = campos[6];
 
                 Carrera carrera = new Carrera(
+                    codigo,
                     especialidad,
                     facultad,
                     descripcion,

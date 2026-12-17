@@ -1,12 +1,14 @@
+
 package modelo.Infraestructura;
 
 import modelo.Dominio.Asignatura;
+import modelo.Infraestructura.Interface.AsignaturaRepositorio;
 import java.util.ArrayList;
 import java.util.List;
 import java.nio.file.Path;
 import java.nio.file.Files;
 
-public class RepositorioAsignaturaTXT {
+public class RepositorioAsignaturaTXT implements AsignaturaRepositorio {
 
     private String nombreArchivo;
 
@@ -14,6 +16,7 @@ public class RepositorioAsignaturaTXT {
         this.nombreArchivo = nombreArchivo;
     }
 
+    @Override
     public List<Asignatura> getAll() {
         try {
             List<String> datos = Files.readAllLines(Path.of(nombreArchivo));
@@ -22,13 +25,15 @@ public class RepositorioAsignaturaTXT {
             for (String fila : datos) {
                 String[] campos = fila.split(";");
 
-                String nivel = campos[0];
-                String credito = campos[1];
-                double hora_total = Double.parseDouble(campos[2]);
-                String tipo_asignatura = campos[3];
-                String area_formacion = campos[4];
+                String codigo = campos[0];
+                String nivel = campos[1];
+                String credito = campos[2];
+                double hora_total = Double.parseDouble(campos[3]);
+                String tipo_asignatura = campos[4];
+                String area_formacion = campos[5];
 
                 Asignatura asignatura = new Asignatura(
+                    codigo,
                     nivel,
                     credito,
                     hora_total,

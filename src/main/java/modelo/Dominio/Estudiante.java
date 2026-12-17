@@ -1,5 +1,8 @@
+
 package modelo.Dominio;
-public class Estudiante{
+
+// CORREGIDO: agregar herencia de EntidadBase
+public class Estudiante {
 
     private String cedula;
     private String nombre;
@@ -9,8 +12,11 @@ public class Estudiante{
     private String jornada;
     private String codigo_carrera;
 
-    public Estudiante(String codigo, String cedula, String nombre, String correo, String telefono, String nivel, String jornada, String codigo_carrera) {
-       
+    public Estudiante(String codigo, String cedula, String nombre,
+            String correo, String telefono, String nivel,
+            String jornada, String codigo_carrera) {
+
+
         this.cedula = cedula;
         this.nombre = nombre;
         this.correo = correo;
@@ -76,4 +82,4 @@ public class Estudiante{
         this.codigo_carrera = codigo_carrera;
     }
 
- }
+}

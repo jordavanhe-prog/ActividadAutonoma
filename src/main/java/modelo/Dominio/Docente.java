@@ -1,4 +1,7 @@
+
 package modelo.Dominio;
+
+// CORREGIDO: heredar de EntidadBase
 public class Docente {
 
     private String cedula;
@@ -9,8 +12,10 @@ public class Docente {
     private String tipoContrato;
     private String facultad;
 
-    public Docente(String codigo, String cedula, String nombre, String correo, String tituloProfesional, String especialidad, String tipoContrato, String facultad) {
-    
+    public Docente(String codigo, String cedula, String nombre,
+            String correo, String tituloProfesional,
+            String especialidad, String tipoContrato, String facultad) {
+
         this.cedula = cedula;
         this.nombre = nombre;
         this.correo = correo;

@@ -1,8 +1,8 @@
 package modelo.Infraestructura.Interface;
 
 import java.util.List;
-import modelo.Dominio.Docentes;
+import modelo.Dominio.Docente;
 
-public interface DocenteRepositorio{
-	public List<Docente> getAll();
+public interface DocenteRepositorio {
+    public List<Docente> getAll();
 }

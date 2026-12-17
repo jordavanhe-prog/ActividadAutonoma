@@ -1,12 +1,13 @@
 package modelo.Infraestructura;
 
 import modelo.Dominio.Asistencia;
+import modelo.Infraestructura.Interface.AsistenciaRepositorio;
 import java.util.ArrayList;
 import java.util.List;
 import java.nio.file.Path;
 import java.nio.file.Files;
 
-public class RepositorioAsistenciaTXT {
+public class RepositorioAsistenciaTXT implements AsistenciaRepositorio {
 
     private String nombreArchivo;
 
@@ -14,6 +15,7 @@ public class RepositorioAsistenciaTXT {
         this.nombreArchivo = nombreArchivo;
     }
 
+    @Override
     public List<Asistencia> getAll() {
         try {
             List<String> datos = Files.readAllLines(Path.of(nombreArchivo));
@@ -22,22 +24,24 @@ public class RepositorioAsistenciaTXT {
             for (String fila : datos) {
                 String[] campos = fila.split(";", -1);
 
-                String fecha = campos[0];
-                double hora_registro = Double.parseDouble(campos[1]);
-                String codigo_estudiante = campos[2];
-                String codigo_asignatura = campos[3];
-                String codigo_docente = campos[4];
-                String estado = campos[5];
-                String observación = campos[6];
+                String codigo = campos[0];
+                String fecha = campos[1];
+                String hora_registro = campos[2];
+                String codigo_estudiante = campos[3];
+                String codigo_asignatura = campos[4];
+                String codigo_docente = campos[5];
+                String estado = campos[6];
+                String observacion = campos[7];
 
                 Asistencia asistencia = new Asistencia(
+                    codigo,
                     fecha,
                     hora_registro,
                     codigo_estudiante,
                     codigo_asignatura,
                     codigo_docente,
                     estado,
-                    observación
+                    observacion
                 );
 
                 lista.add(asistencia);

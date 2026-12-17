@@ -1,4 +1,4 @@
-package modelo.Infraestructura.Interfaces;
+package modelo.Infraestructura.Interface;
 
 import java.util.List;
 import modelo.Dominio.Asignatura;
