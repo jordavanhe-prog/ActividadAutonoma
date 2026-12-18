@@ -1,9 +1,12 @@
-C:\Users\HP\Downloads\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Aplicacion\SistemaInstituto.java
+C:\Users\HP\Downloads\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Aplicacion\ConfiguracionFactory.java
+C:\Users\HP\Downloads\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Aplicacion\InstitutoRepositorioFactory.java
+C:\Users\HP\Downloads\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Aplicacion\InstitutoSalidaFactory.java
 C:\Users\HP\Downloads\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Dominio\Asignatura.java
 C:\Users\HP\Downloads\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Dominio\Asistencia.java
 C:\Users\HP\Downloads\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Dominio\Aula.java
 C:\Users\HP\Downloads\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Dominio\Calificacion.java
 C:\Users\HP\Downloads\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Dominio\Carrera.java
+C:\Users\HP\Downloads\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Dominio\Configuracion.java
 C:\Users\HP\Downloads\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Dominio\Docente.java
 C:\Users\HP\Downloads\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Dominio\Estudiante.java
 C:\Users\HP\Downloads\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Dominio\Horario.java
@@ -44,3 +47,4 @@ C:\Users\HP\Downloads\SistemaInstitucional\SistemaInstitucional\src\main\java\mo
 C:\Users\HP\Downloads\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Presentacion\InstitutoConsola.java
 C:\Users\HP\Downloads\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Presentacion\InstitutoHTML.java
 C:\Users\HP\Downloads\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Presentacion\InstitutoSalida.java
+C:\Users\HP\Downloads\SistemaInstitucional\SistemaInstitucional\src\main\java\modelo\Presentacion\InstitutoVentana.java

@@ -29,8 +29,7 @@ public class RepositorioCarreraJSON implements CarreraRepositorio {
             if (datos != null) {
                 for (JsonElement elemento : datos) {
                     JsonObject obj = elemento.getAsJsonObject();
-
-                    String codigo = obj.get("codigo").getAsString();
+		    String codigo = obj.get("codigo").getAsString();
                     String especialidad = obj.get("especialidad").getAsString();
                     String facultad = obj.get("facultad").getAsString();
                     String descripcion = obj.get("descripcion").getAsString();

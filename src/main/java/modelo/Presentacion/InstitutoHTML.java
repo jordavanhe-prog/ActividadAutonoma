@@ -18,6 +18,17 @@ import java.nio.charset.StandardCharsets;
 
 public class InstitutoHTML implements InstitutoSalida{
 
+	private String plantilla;
+
+	public InstitutoHTML(){
+		try {
+			plantilla = Files.readString(Path.of("PlantillaHTML.txt"), StandardCharsets.UTF_8);
+		} catch (Exception e) {
+			String mensaje = "Error al leer PlantillaHTML.txt";
+			throw new RuntimeException(mensaje, e);
+		}
+	}
+	
 	@Override
 	public void showAsignatura(List<Asignatura> lista) {
 		String tabla = "<table border='1'>";
@@ -41,9 +52,9 @@ public class InstitutoHTML implements InstitutoSalida{
 		}
 		tabla += "</table>";
 		try {
-			String plantilla = Files.readString(Path.of("PlantillaHTML.TXT"));
+			
 			plantilla = plantilla.replace("</ListaAsignatura>", tabla);
-			Files.writeString(Path.of("salidaHTML"), plantilla);
+			Files.writeString(Path.of("salidaHTML.html"), plantilla);
 		} catch(Exception e) {
 			String mensaje = "Error al generar archivos de salida HTML";
 			throw new RuntimeException(mensaje, e);
@@ -75,7 +86,7 @@ public class InstitutoHTML implements InstitutoSalida{
 		}
 		tabla += "</table>";
 		try {
-			String plantilla = Files.readString(Path.of("PlantillaHTML.txt"));
+			
 			plantilla = plantilla.replace("</ListaAsistencia>", tabla);
 			Files.writeString(Path.of("salidaHTML.html"), plantilla);
 		} catch(Exception e) {
@@ -86,7 +97,7 @@ public class InstitutoHTML implements InstitutoSalida{
 
 	@Override
 	public void showAula(List<Aula> lista) {
-		String tabla = "<table bourder='3'>";
+		String tabla = "<table border='1'>";
 		for(Aula aula: lista) {
 			String fila = "<tr>";
 			String nombre = aula.getNombre();
@@ -108,7 +119,7 @@ public class InstitutoHTML implements InstitutoSalida{
 		}
 		tabla += "</table>";
 		try {
-			String plantilla = Files.readString(Path.of("PlantillaHTML.txt"));
+			
 			plantilla = plantilla.replace("</ListaAula>", tabla);
 			Files.writeString(Path.of("salidaHTML.html"), plantilla);
 		} catch(Exception e) {
@@ -119,7 +130,7 @@ public class InstitutoHTML implements InstitutoSalida{
 
 	@Override
 	public void showCalificacion(List<Calificacion> lista) {
-		String tabla = "<table bourder='3'>";
+		String tabla = "<table border='1'>";
 		for(Calificacion calificacion: lista) {
 			String fila = "<tr>";
 			String estudiante 	= calificacion.getEstudiante();
@@ -141,8 +152,8 @@ public class InstitutoHTML implements InstitutoSalida{
 		}
 		tabla += "</table>";
 		try {
-			String plantilla = Files.readString(Path.of("PlantillaHTML.txt"));
-			plantilla = plantilla.replace("</ListaAula>", tabla);
+			
+			plantilla = plantilla.replace("</ListaCalificacion>", tabla);
 			Files.writeString(Path.of("salidaHTML.html"), plantilla);
 		} catch(Exception e) {
 			String mensaje = "Error al generar archivos de salida HTML";
@@ -152,7 +163,7 @@ public class InstitutoHTML implements InstitutoSalida{
 
 	@Override
 	public void showPeriodoAcademico(List<PeriodoAcademico> lista) {
-		String tabla = "<table bourder='3'>";
+		String tabla = "<table border='1'>";
 		for(PeriodoAcademico periodoacademico: lista) {
 			String fila = "<tr>";
 			String nombre 		= periodoacademico.getNombre();
@@ -174,8 +185,8 @@ public class InstitutoHTML implements InstitutoSalida{
 		}
 		tabla += "</table>";
 		try {
-			String plantilla = Files.readString(Path.of("PlantillaHTML.txt"));
-			plantilla = plantilla.replace("</ListaAula>", tabla);
+			
+			plantilla = plantilla.replace("</ListaPeriodoAcademico>", tabla);
 			Files.writeString(Path.of("salidaHTML.html"), plantilla);
 		} catch(Exception e) {
 			String mensaje = "Error al generar archivos de salida HTML";
@@ -185,7 +196,7 @@ public class InstitutoHTML implements InstitutoSalida{
 
 	@Override
 	public void showMatricula(List<Matricula> lista) {
-		String tabla = "<table bourder='3'>";
+		String tabla = "<table border='1'>";
 		for(Matricula matricula: lista) {
 			String fila = "<tr>";
 			String periodoAcademcio	= matricula.getPeriodoAcademico();
@@ -207,8 +218,8 @@ public class InstitutoHTML implements InstitutoSalida{
 		}
 		tabla += "</table>";
 		try {
-			String plantilla = Files.readString(Path.of("PlantillaHTML.txt"));
-			plantilla = plantilla.replace("</ListaAula>", tabla);
+			
+			plantilla = plantilla.replace("</ListaMatricula>", tabla);
 			Files.writeString(Path.of("salidaHTML.html"), plantilla);
 		} catch(Exception e) {
 			String mensaje = "Error al generar archivos de salida HTML";
@@ -218,7 +229,7 @@ public class InstitutoHTML implements InstitutoSalida{
 
 	@Override
 	public void showHorario(List<Horario> lista) {
-		String tabla = "<table bourder='3'>";
+		String tabla = "<table border='1'>";
 		for(Horario horario: lista) {
 			String fila = "<tr>";
 			String dia		= horario.getDia();
@@ -240,8 +251,8 @@ public class InstitutoHTML implements InstitutoSalida{
 		}
 		tabla += "</table>";
 		try {
-			String plantilla = Files.readString(Path.of("PlantillaHTML.txt"));
-			plantilla = plantilla.replace("</ListaAula>", tabla);
+			
+			plantilla = plantilla.replace("</ListaHorario>", tabla);
 			Files.writeString(Path.of("salidaHTML.html"), plantilla);
 		} catch(Exception e) {
 			String mensaje = "Error al generar archivos de salida HTML";
@@ -251,7 +262,7 @@ public class InstitutoHTML implements InstitutoSalida{
 
 	@Override
 	public void showEstudiante(List<Estudiante> lista) {
-		String tabla = "<table bourder='3'>";
+		String tabla = "<table border='1'>";
 		for(Estudiante estudiante: lista) {
 			String fila = "<tr>";
 			String cedula		= estudiante.getCedula();
@@ -273,8 +284,8 @@ public class InstitutoHTML implements InstitutoSalida{
 		}
 		tabla += "</table>";
 		try {
-			String plantilla = Files.readString(Path.of("PlantillaHTML.txt"));
-			plantilla = plantilla.replace("</ListaAula>", tabla);
+			
+			plantilla = plantilla.replace("</ListaEstudiante>", tabla);
 			Files.writeString(Path.of("salidaHTML.html"), plantilla);
 		} catch(Exception e) {
 			String mensaje = "Error al generar archivos de salida HTML";
@@ -284,7 +295,7 @@ public class InstitutoHTML implements InstitutoSalida{
 
 	@Override
 	public void showDocente(List<Docente> lista) {
-		String tabla = "<table bourder='3'>";
+		String tabla = "<table border='1'>";
 		for(Docente docente: lista) {
 			String fila = "<tr>";
 			String cedula			= docente.getCedula();
@@ -306,8 +317,8 @@ public class InstitutoHTML implements InstitutoSalida{
 		}
 		tabla += "</table>";
 		try {
-			String plantilla = Files.readString(Path.of("PlantillaHTML.txt"));
-			plantilla = plantilla.replace("</ListaAula>", tabla);
+			
+			plantilla = plantilla.replace("</ListaDocente>", tabla);
 			Files.writeString(Path.of("salidaHTML.html"), plantilla);
 		} catch(Exception e) {
 			String mensaje = "Error al generar archivos de salida HTML";
@@ -318,7 +329,7 @@ public class InstitutoHTML implements InstitutoSalida{
 	
 	@Override
 	public void showCarrera(List<Carrera> lista) {
-		String tabla = "<table bourder='3'>";
+		String tabla = "<table border='1'>";
 		for(Carrera carrera: lista) {
 			String fila = "<tr>";
 			String especialidad		= carrera.getEspecialidad();
@@ -338,8 +349,8 @@ public class InstitutoHTML implements InstitutoSalida{
 		}
 		tabla += "</table>";
 		try {
-			String plantilla = Files.readString(Path.of("PlantillaHTML.txt"));
-			plantilla = plantilla.replace("</ListaAula>", tabla);
+			
+			plantilla = plantilla.replace("</ListaCarrera>", tabla);
 			Files.writeString(Path.of("salidaHTML.html"), plantilla);
 		} catch(Exception e) {
 			String mensaje = "Error al generar archivos de salida HTML";

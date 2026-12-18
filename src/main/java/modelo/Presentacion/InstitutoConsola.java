@@ -23,6 +23,7 @@ public class InstitutoConsola implements InstitutoSalida {
     }
 
     // Métodos
+    @Override
     public void showAsignatura(List<Asignatura> lista) {
         int contador = 0;
         for (Asignatura asignatura : lista) {

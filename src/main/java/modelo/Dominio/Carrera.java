@@ -4,6 +4,7 @@ package modelo.Dominio;
 public class Carrera {
 
     // Declaración de los atributos (en el mismo orden que en Entidades.json)
+    private String codigo;
     private String especialidad;
     private String facultad;
     private String descripcion;
@@ -16,7 +17,8 @@ public class Carrera {
             String descripcion, String titulo_otorgado,
             String total_creditos, String modalidad) {
 
-        this.especialidad = especialidad;
+        this.codigo = codigo;
+	this.especialidad = especialidad;
         this.facultad = facultad;
         this.descripcion = descripcion;
         this.titulo_otorgado = titulo_otorgado;
@@ -25,6 +27,13 @@ public class Carrera {
     }
 
     // Getters y Setters (no se repiten id ni codigo porque ya se heredan de EntidadBase)
+    public String getCodigo(){
+	return codigo;
+    }
+    public void setCodigo(String codigo){
+	this.codigo = codigo;
+    }
+
     public String getEspecialidad() {
         return especialidad;
     }
